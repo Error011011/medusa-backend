@@ -1,0 +1,3 @@
+Order_ID,Display_ID,Order status,Date,Customer First name,Customer Last name,Customer Email,Customer ID,Shipping Address 1,Shipping Address 2,Shipping Country Code,Shipping City,Shipping Postal Code,Shipping Region ID,Fulfillment Status,Payment Status,Subtotal,Shipping Total,Discount Total,Tax Total,Total,Currency Code
+order_01MA47AN6X18E0MY0YY8CHN32N,1,pending,2026-12-18T09:22:00.543Z,,,kvalorf@gmail.com,cus_01MA47AN56HWPEP8D0AK8QX383,dsfd,3432,ru,СПб,192242,reg_01MA45PGN5XJHQGVZEKV31GM1V,not_fulfilled,captured,100,0,0,0,100,eur
+order_01MA5564SB6XDHYMMT3RZPAB1R,2,pending,2026-12-18T18:03:49.933Z,,,kvalorf@gmail.com,cus_01MA47AN56HWPEP8D0AK8QX383,fds,fads,ad,432,23421,reg_01MA45PGN5XJHQGVZEKV31GM1V,not_fulfilled,not_paid,500,0,0,0,500,eur
